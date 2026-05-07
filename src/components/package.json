@@ -1,0 +1,25 @@
+{
+  "name": "@make-kits/primereact",
+  "version": "1.0.0",
+  "description": "Complete PrimeReact component kit with Lara Light Blue theme",
+  "main": "index.ts",
+  "types": "index.ts",
+  "keywords": [
+    "primereact",
+    "react",
+    "ui",
+    "components",
+    "design-system"
+  ],
+  "peerDependencies": {
+    "primereact": "10.9.7",
+    "primeicons": "7.0.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-org/primereact-kit"
+  },
+  "license": "MIT"
+}

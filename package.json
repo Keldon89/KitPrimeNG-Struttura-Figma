@@ -1,0 +1,56 @@
+{
+  "name": "@make-kits/primeng",
+  "version": "1.0.2",
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "clsx": "2.1.1",
+    "lucide-react": "0.487.0",
+    "primeicons": "7.0.0",
+    "primereact": "10.9.7",
+    "quill": "^2.0.3",
+    "react-hook-form": "7.55.0",
+    "react-router": "7.13.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.1.12",
+    "@vitejs/plugin-react": "4.7.0",
+    "tailwindcss": "4.1.12",
+    "vite": "6.3.5"
+  },
+  "peerDependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "react-dom": {
+      "optional": true
+    }
+  },
+  "pnpm": {
+    "overrides": {
+      "vite": "6.3.5"
+    }
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./style.css": "./dist/style.css",
+    "./dist/*": {
+      "types": "./dist/*",
+      "import": "./dist/*"
+    },
+    "./guidelines/*": "./guidelines/*"
+  },
+  "files": [
+    "dist",
+    "**/*.md"
+  ]
+}

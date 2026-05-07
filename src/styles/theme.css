@@ -1,0 +1,203 @@
+/* Custom theme overrides for PrimeReact Kit */
+
+/* Button height override - 33px (normal) */
+.p-button {
+  height: 33px;
+  padding: 0 1rem;
+  min-width: auto;
+  font-size: 14px;
+}
+
+.p-button.p-button-icon-only {
+  width: 33px;
+  padding: 0;
+}
+
+.p-button .p-button-label {
+  font-weight: normal;
+}
+
+/* Input components height override - 33px (normal) */
+.p-inputtext {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+.p-inputnumber-input {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+.p-password input {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+.p-dropdown {
+  height: 33px;
+  font-size: 14px;
+}
+
+.p-dropdown .p-dropdown-label {
+  padding: 0 0.75rem;
+  line-height: 33px;
+}
+
+.p-multiselect {
+  min-height: 33px;
+  font-size: 14px;
+}
+
+.p-multiselect .p-multiselect-label {
+  padding: 0 0.75rem;
+  line-height: 33px;
+}
+
+.p-calendar .p-inputtext {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+.p-autocomplete .p-autocomplete-input {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+.p-cascadeselect {
+  height: 33px;
+  font-size: 14px;
+}
+
+.p-cascadeselect .p-cascadeselect-label {
+  padding: 0 0.75rem;
+  line-height: 33px;
+}
+
+.p-treeselect {
+  height: 33px;
+  font-size: 14px;
+}
+
+.p-treeselect .p-treeselect-label {
+  padding: 0 0.75rem;
+  line-height: 33px;
+}
+
+.p-listbox .p-listbox-list {
+  padding: 0;
+}
+
+.p-inputmask {
+  height: 33px;
+  padding: 0 0.75rem;
+  font-size: 14px;
+  line-height: 33px;
+}
+
+/* Chips input */
+.p-chips .p-chips-multiple-container {
+  min-height: 33px;
+  padding: 0.25rem 0.75rem;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.p-chips .p-chips-token {
+  padding: 0.15rem 0.5rem;
+  margin-right: 0.25rem;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+/* IconField padding adjustments */
+.p-icon-field .p-inputtext {
+  padding-left: 2.5rem;
+}
+
+.p-icon-field.p-icon-field-right .p-inputtext {
+  padding-left: 0.75rem;
+  padding-right: 2.5rem;
+}
+
+.p-icon-field > .p-input-icon {
+  position: absolute;
+  top: 50%;
+  margin-top: -0.5rem;
+  left: 0.75rem;
+}
+
+.p-icon-field.p-icon-field-right > .p-input-icon {
+  left: auto;
+  right: 0.75rem;
+}
+
+/* SplitButton height */
+.p-splitbutton .p-button {
+  height: 33px;
+}
+
+/* FileUpload button */
+.p-fileupload .p-button {
+  height: 33px;
+}
+
+/* Size variants - SMALL */
+.p-button.p-button-sm {
+  height: 28px;
+  padding: 0 0.75rem;
+  font-size: 12px;
+}
+
+.p-button.p-button-sm.p-button-icon-only {
+  width: 28px;
+}
+
+.p-inputtext.p-inputtext-sm {
+  height: 28px;
+  padding: 0 0.5rem;
+  font-size: 12px;
+  line-height: 28px;
+}
+
+/* Size variants - LARGE */
+.p-button.p-button-lg {
+  height: 40px;
+  padding: 0 1.25rem;
+  font-size: 16px;
+}
+
+.p-button.p-button-lg.p-button-icon-only {
+  width: 40px;
+}
+
+.p-inputtext.p-inputtext-lg {
+  height: 40px;
+  padding: 0 1rem;
+  font-size: 16px;
+  line-height: 40px;
+}
+
+/* FloatLabel adjustments */
+.p-float-label input:focus ~ label,
+.p-float-label input.p-filled ~ label,
+.p-float-label .p-inputwrapper-focus ~ label,
+.p-float-label .p-inputwrapper-filled ~ label {
+  top: -0.5rem;
+  font-size: 12px;
+}
+
+.p-float-label > label {
+  top: 50%;
+  transform: translateY(-50%);
+}

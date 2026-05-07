@@ -1,0 +1,7 @@
+@import 'tailwindcss';
+
+/*
+  Tailwind is available but PrimeReact components should be used first.
+  Use Tailwind only for layout (flex, grid, gap, padding) and custom
+  wrappers — never override PrimeReact component internals with Tailwind.
+*/
